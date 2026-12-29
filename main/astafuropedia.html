@@ -131,25 +131,72 @@
             height: 150px;
             border: 1px solid white;
         }
+        .edit {
+            position: relative;
+            top: 20px;
+            left: 15px;
+            background-color: rgba(56, 51, 51, 0.164);
+            border-radius: 4px;
+        }
+        label {
+            position: relative;
+            left: 150px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+        }
+        .label {
+            position: relative;
+            left: 150px;
+            background-color: rgba(56, 51, 51, 0.164);
+            border-radius: 4px;
+        }
     </style>
     <script>
         function showSection(sectionId, element) {
             let sections = document.querySelectorAll('.section');
-            sections.forEach(sections => sections.classList.add('hidden'));
-
-            const targetSections = document.getElementById(sectionId)
-            if (targetSections) {
-                    targetSections.classList.remove('hidden')
-            };
+            sections.forEach(sections => sections.classList.add('hidden'))
+         
+            const targetSection = document.getElementById(sectionId);
+            if(targetSection){
+                targetSection.classList.remove('hidden');
+            }
         };    
     </script>
     <h1 class="text">AstafuroRL</h1>
-    <a class="register" href="https://t.me/astafurorl_bot" type="button">Войти</a>
     <div class="apps">
         <button class="btn" onclick="showSection('astafuropedia', this)">Astafuropedia</button>
+        <button class="btn" onclick="showSection('addpages', this)">Добавить статью</button>
     </div>
     <div class="home">
-        <div id="astafuropedia" class="section">
+        <div id="addpages" class="section hidden">
+        <form action="/addpages" method="post">
+            <label for="title">Название статьи:</label>
+            <input type="text" class="edit" id="title" name="title" required><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <textarea class="label" id="tom" name="tom" rows="1" cols="12"></textarea><br>
+            <textarea class="edit" id="content" name="content" rows="10" cols="50" required></textarea><br><br>
+            <label for="username">Юз в телеграмме:</label>
+            <input type="text" class="edit" id="username" name="username" required><br><br>
+            <input type="submit" class="btn btn-primary" value="Добавить статью">
+        </form>
+        </div>
+        <div id="astafuropedia" class="section hidden">
             <img src="IMG_20260831_145848_055.png" class="rl">
             <h2 class="Welcome">Добро пожаловать на Astafuropedia!</h2>
             <h3 class="text">На этой странице собрана вся история Russian Liberty, с которой вы можете ознакомится тут и узнавать новое об чате</h3>
@@ -202,12 +249,8 @@
                 но Бенито в кратчайшие сроки создал новый канал и чат.<h3>              
               <h1 class="text">В настоящий момент</h1>
               <h3 class="text">На данный момент в чате остаётся хороший актив, но происходит стагнация. Некоторые старые участники ушли или были забанены. РЛ развивается в творческом плане благодаря созданию новых фотожаб.</h3>
-              <h1 class="text">Комментарии</h1>
-              <div class="comenntary">
-                <div class="comment">
-                </div>
-              </div>
-        </div>    
-    </div> 
+        </div>
+
+</div> 
 </body>
 </html>
